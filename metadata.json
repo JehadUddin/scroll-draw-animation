@@ -1,0 +1,5 @@
+{
+  "name": "scroll draw animation",
+  "description": "A minimalist application showcasing an animated SVG squiggle effect on scroll.",
+  "requestFramePermissions": []
+}

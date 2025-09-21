@@ -1,0 +1,26 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  font-size: 32px;
+}
+
+body {
+  background-color: #faf4e7;
+  color: #000000;
+}
+
+svg.squiggle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 200vh;
+  z-index: 1;
+}
+
+svg.squiggle path {
+  stroke-width: 0.5rem;
+}
